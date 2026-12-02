@@ -33,7 +33,7 @@ I am a hardware engineer passionate about researching and developing **IoT syste
 #### 1. Smart Parcel Locker System (Graduation Thesis)
 - **Hardware:** Custom ESP32-S3-WROOM-1 main controller PCB + Multi-rail LM2596/XL1509 power board, Raspberry Pi 4 master unit, dual PCF8574/MCP23017 I2C I/O expanders, MAX98357A I2S audio, SIMCOM A7680C 4G module.
 - **Features:** Computer vision parcel sizing (YOLO), 5-compartment servo actuation, optical/magnetic door sensing, local WAV voice guidance, and real-time Firebase synchronization.
-- **Repository:** [smart-locker-web](https://github.com/tuanphuongthai-lab/smart-locker-web)
+
 
 #### 2. BLE 5.4 Motorcycle RGB LED Controller
 - **Hardware:** Custom compact PCB designed around WCH **CH592F** RISC-V BLE microcontroller driving WS2812 addressable LEDs with automotive power protection.
